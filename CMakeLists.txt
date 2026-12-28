@@ -16,9 +16,11 @@ option(MRS_MSGS_DOCS_BUILD_ONLY "Set documentation generation build only" OFF)
 set(msg_files
   msg/bumper/Histogram.msg
   msg/bumper/ObstacleSectors.msg
+  msg/errorgraph/Errorgraph.msg
   msg/errorgraph/ErrorgraphElement.msg
   msg/errorgraph/ErrorgraphElementArray.msg
   msg/errorgraph/ErrorgraphError.msg
+  msg/errorgraph/ErrorgraphGraphElement.msg
   msg/errorgraph/ErrorgraphNodeID.msg
   msg/gazebo_simulation/GazeboSpawnerStatus.msg
   msg/gazebo_simulation/GazeboSpawnerVehicle.msg
